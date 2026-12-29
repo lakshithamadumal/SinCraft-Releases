@@ -1,55 +1,75 @@
-<p align="center">
-  <img src="https://sincraft.vercel.app/assets/logo.png" alt="SinCraft Logo" width="96" />
-</p>
+<div align="center">
 
-<h1 align="center">SinCraft</h1>
+<img src="https://sincraft.vercel.app/assets/logo.png" alt="SinCraft Logo" width="112" height="112" />
 
-<p align="center">
-  <strong>Free Sinhala &amp; Singlish AI Caption Overlay Studio for Windows</strong><br />
-  Generate word-synced Sinhala &amp; Singlish captions and export crisp transparent Overlay Videos for <b>CapCut, Premiere Pro, DaVinci Resolve, After Effects, Filmora</b> &amp; any editor.
-</p>
+# SinCraft
 
-<p align="center">
-  <a href="https://sincraft.vercel.app/"><b>Official Website</b></a> ·
-  <a href="https://github.com/lakshithamadumal/SinCraft-Releases/releases/latest"><b>Download Latest (.exe)</b></a> ·
-  <a href="https://www.facebook.com/sincraft"><b>Facebook</b></a> ·
-  <a href="https://wa.me/94712654117"><b>WhatsApp Support</b></a>
-</p>
+**100% Free Sinhala & Singlish AI Caption Studio for Windows**
 
-<p align="center">
-  <img src="https://sincraft.vercel.app/assets/sincraft-og-banner.jpg" alt="SinCraft Sinhala Caption Presets Showcase" width="100%" />
-</p>
+Generate accurate Sinhala and Singlish captions, create AI voiceovers & scripts, translate EN ↔ සිං, style captions with **49 presets** & **26 animations**, and export crisp **up to 4K Overlay Videos** plus **SRT / VTT / ASS / TXT** for **CapCut, Premiere Pro, DaVinci Resolve, After Effects, Filmora**, and any other video editor — zero broken Sinhala letters, zero subscriptions.
+
+[![Download Latest](https://img.shields.io/github/v/release/lakshithamadumal/SinCraft-Releases?label=Download%20Latest&color=14C8C8&labelColor=0F1115&style=for-the-badge)](https://github.com/lakshithamadumal/SinCraft-Releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/lakshithamadumal/SinCraft-Releases/total?color=22C55E&labelColor=0F1115&style=for-the-badge)](https://github.com/lakshithamadumal/SinCraft-Releases/releases)
+[![Website](https://img.shields.io/badge/Website-sincraft.vercel.app-14C8C8?labelColor=0F1115&style=for-the-badge)](https://sincraft.vercel.app/)
+
+[**Download Latest (.exe)**](https://github.com/lakshithamadumal/SinCraft-Releases/releases/latest) · [**Official Website**](https://sincraft.vercel.app/) · [**All Versions**](https://github.com/lakshithamadumal/SinCraft-Releases/releases) · [**Facebook**](https://www.facebook.com/sincraft) · [**WhatsApp Support**](https://wa.me/94712654117)
+
+</div>
 
 ---
 
-## Download
+## Official Releases
 
-Download the latest standalone Windows 10/11 (64-bit) installer from the [**Releases page**](https://github.com/lakshithamadumal/SinCraft-Releases/releases/latest) or [**sincraft.vercel.app**](https://sincraft.vercel.app/).
+This repository hosts the **official Windows installers** and auto-update metadata for **SinCraft**. Download only from this repository or the official site at [sincraft.vercel.app](https://sincraft.vercel.app/).
 
-- **FFmpeg 8.0.1 is bundled** inside the installer — no extra setup needed.
-- **No subscriptions, no watermarks, no export limits** — 100% free forever.
-- **Auto-updates built in** via this public releases repository.
-
-> **Windows SmartScreen Note:** Current builds are unsigned. If Windows SmartScreen appears on first install, click **More info → Run anyway**.
+> **Windows SmartScreen Note:** Releases are currently unsigned indie builds. If Windows displays *"Windows protected your PC"*, click **More info → Run anyway** once to install. **FFmpeg 8.0.1** is bundled inside the installer — no separate setup required.
 
 ---
 
-## Key Features
+## What's Inside SinCraft
 
-- **Gemini AI + Offline Whisper:** Use your own free Google AI Studio Gemini key for accurate Sinhala & Singlish word sync, or switch to offline **faster-whisper**.
-- **True Transparent Overlay Videos:** Export **ProRes 4444**, **VP9 Alpha WebM**, **QuickTime RLE**, Black Screen, Green Screen, or custom color for any video editor.
-- **49 Built-in Sinhala Presets & 26 Animations:** Including **Clean Reveal**, **Emerald Focus**, **Sunset Reel**, **Midnight Gold**, and **Creator Pop**.
-- **8+ Bundled Offline Sinhala Fonts:** Google Sans, Noto Sans/Serif, Gemunu Libre, Abhaya Libre, Yaldevi, Stick No Bills, Maname — plus custom `.ttf/.otf` import.
-- **Direct On-Video Controls:** Drag with magnetic snap guides, resize from all 4 corners, drag left/right handles to wrap lines (`12%–160%`), and rotate smoothly (`-180°` to `180°`).
-- **Local-First Privacy:** Zero tracking servers or telemetry. All projects and settings stay strictly on your PC.
+### Auto Sinhala & Singlish Captions (Unlimited Length)
+- **Gemini AI (Cloud):** Use your own free Google AI Studio API key (`AQ.` and classic `AIza` keys supported) with step-by-step interactive **How to get API Key** guide, automatic model discovery, and silence-aligned word sync.
+- **Whisper (100% Offline):** Run `faster-whisper` locally on your PC — audio never leaves your device.
+- **Smart Cue Chunking:** Balanced 2–4 word captions by default (customizable Min/Max + one-click `Reflow`).
+
+### Built-in AI Creator Tools *(Free with your own Gemini API key)*
+- **සිංහල AI Voiceover (TTS):** Generate lossless `24kHz .wav` narration from 12 natural Gemini voices with inline **Play / Stop preview** right inside the voice picker (cached offline after first play!), tone presets, and one-click **Open in Studio**.
+- **AI Translation (`EN ↔ සිං` & Singlish):** Translate project captions while keeping exact timestamps (`Ctrl+Z` Undo supported), or translate custom pasted text.
+- **AI Script Writer:** Write ready-to-record Reel, Educational, Story, News, or Promo scripts in Singlish, Sinhala, or English with **Copy**, **Save `.txt`**, and **Send to Voiceover**.
+
+### 49 Presets, 26 Motions & Bulk Font Import
+- **49 built-in Sinhala presets** (starting with **Gemunu Viral** & pure-white **Clean Reveal**) + **26 Canvas2D animations** with live hover previews.
+- **Direct on-video editing:** Drag captions with magnetic snap guides, resize from all 4 corners, adjust wrap width with left/right handles, rotate smoothly (`-180°` to `180°`), and style/lock individual captions.
+- **8 bundled offline Sinhala fonts** (`Google Sans`, `Noto Sans Sinhala`, `Noto Serif Sinhala`, `Gemunu Libre`, `Abhaya Libre`, `Yaldevi`, `Stick No Bills`, `Maname`) plus **bulk multi-file `.ttf` / `.otf` / `.woff` / `.woff2` import**.
+
+### 4K Overlay Video & Complete Subtitle / Text Exports
+- **Overlay Video:** Export **Fast (720p)**, **Full HD (1080p)**, or **4K UHD (2160p)** in **ProRes 4444 (`.mov`)**, **QuickTime RLE (`.mov`)**, or **VP9 Alpha (`.webm`)** with **Transparent Alpha**, **Black**, **Green Screen (Chroma Key)**, or **Custom Color**.
+- **Subtitles & Text Tab:** Export **SRT (Unicode UTF-8)**, **SRT (FM Legacy ANSI / Windows-1252)**, **WebVTT (`.vtt`)**, **ASS Styled Karaoke (`.ass`)**, **Plain Transcript (`.txt`)**, and **Timestamped Transcript (`.txt`)**.
+
+### Local-First Studio & Easy Support
+- Auto-saves up to **100** recent projects locally in `Documents\SinCraft\Projects` with **Save History** snapshots and full Undo/Redo.
+- **In-app Bug Report** with optional screenshot attachment + built-in **Auto-Updater** & **What's New** release notes.
+- **Anonymous Usage Stats (Opt-Out):** Packaged builds send only a random install ID, version, render count, and duration to power live community stats on [sincraft.vercel.app](https://sincraft.vercel.app/). Zero videos, filenames, captions, or API keys are ever collected — disable anytime in **Settings → Privacy & Community Stats**.
+
+---
+
+## System Requirements
+
+- **OS:** Windows 10 / 11 (64-bit)
+- **Bundled:** FFmpeg 8.0.1 (no manual install needed)
+- **Optional:** Free Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey) (for cloud captions, voiceover, translation & scripts) or Python + `faster-whisper` (for offline captions)
 
 ---
 
 ## Links & Support
 
-- **Website:** https://sincraft.vercel.app/
-- **Facebook:** https://www.facebook.com/sincraft
-- **WhatsApp:** https://wa.me/94712654117 (`+94 71 265 4117`)
-- **Developer:** [Lakshitha Madumal](https://www.lakshithamadumal.me/)
+- **Download Website:** [sincraft.vercel.app](https://sincraft.vercel.app/)
+- **All Releases:** [github.com/lakshithamadumal/SinCraft-Releases/releases](https://github.com/lakshithamadumal/SinCraft-Releases/releases)
+- **Facebook Page:** [facebook.com/sincraft](https://www.facebook.com/sincraft)
+- **WhatsApp Support:** [+94 71 265 4117](https://wa.me/94712654117)
+- **Developer:** [Lakshitha Madumal](https://www.lakshithamadumal.me/) · [Medium](https://medium.com/@lakshithamadumal)
 
-<sub>© 2026 SinCraft · This repository hosts official public installers and auto-update metadata only.</sub>
+> SinCraft Studio is an independent utility and is not affiliated with, sponsored by, or endorsed by CapCut/ByteDance, Adobe, or Blackmagic Design.
+>
+> © 2026 Lakshitha Madumal. All rights reserved.
